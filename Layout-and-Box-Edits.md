@@ -4,6 +4,20 @@ The distilled model with the **flux3** preset (Euler, FLUX.3, 16 steps, CFG 1), 
 
 The boxes follow [Black Forest Labs' guide](https://docs.bfl.ai/flux_3/flux3_image_bounding_boxes): a JSON list at the end of the prompt, each element with an `id`, a `bbox` of `[top, left, bottom, right]` on a 0-1000 grid and a `desc`, and the caption names each element as `<id>`.
 
+### Drawing the boxes: the FLUX 3 Layout panel
+
+<table><tr><td align="center" valign="top"><a href="images/layout-panel.png"><img src="images/layout-panel.png" alt="The FLUX 3 Layout panel" width="300"></a><br><sub>the panel</sub></td><td align="center" valign="top"><a href="images/layout-panel-result.jpg"><img src="images/layout-panel-result.jpg" alt="The picture made from the drawn boxes" width="420"></a><br><sub>the result</sub></td></tr></table>
+
+**FLUX 3 Layout**, in txt2img and img2img, writes the list for you: drag on the frame (shaped like the picture's width and height) to draw a box, give it a name and a description, and click **Write to prompt**. The `<name>` button puts each tag at the cursor in the caption. The two boxes above, a teapot and a vase, made this prompt (16 steps, CFG 1, random seed):
+
+```text
+Full-color studio photograph of a still life on a plain off-white backdrop: a glossy red ceramic teapot <teapot_1> and a tall cobalt-blue glass vase <vase_1> on a pale oak tabletop. [{"id": "teapot_1", "bbox": [102, 101, 465, 448], "desc": "A round glossy red ceramic teapot with a curved spout."}, {"id": "vase_1", "bbox": [541, 599, 947, 932], "desc": "A tall slender cobalt-blue glass vase."}]
+```
+
+The vase rises above its box: boxes guide placement and scale, they are not a hard mask.
+
+For box edits, each element's kind is **add new** (`from: target`), **from reference** (`from: ref_image_N`, drawn twice: where it is, then where it goes) or **remove** (where it is only); in img2img the input picture shows behind the frame.
+
 ### A centered figure
 
 <a href="images/layout-silhouette.jpg"><img src="images/layout-silhouette.jpg" alt="A black running silhouette on chartreuse" width="520"></a>

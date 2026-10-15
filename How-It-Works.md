@@ -45,6 +45,8 @@ With the INT8 files the overflow did not turn into NaN, but into burnt-looking c
 - The boxes are plain text in the prompt; the model was trained to read them.
 - **sd-dynamic-prompts** reads `{x}` as a variant with one option and removes the braces, which turns the list of elements into a flat list. The text encoder rebuilds it - every element starts with its `"id"` - and uses the rebuilt list only when it is valid JSON. The infotext still shows the prompt as sd-dynamic-prompts left it.
 - Forge's own prompt syntax leaves the list alone: `[a:b:step]` needs a number, and `<id>` tags are not extra networks.
+- The **FLUX 3 Layout** panel only edits the prompt text, in the browser: it adds no generation setting. **Write to prompt** replaces the last list in the prompt (intact or brace-stripped) or appends one, in Black Forest Labs' formatting; **Read from prompt** parses it back. Coordinates are relative to the output's width and height.
+- **Other models.** Qwen-Image 2.1 ignores these coordinates (tested: the teapot and vase prompt kept Qwen's own composition). Qwen edits by boxes drawn into the picture itself with a short note ("Inside the red box: …", then "Remove the red box outline"); FLUX 3 does the opposite - it reads the coordinates and treats a drawn box as part of the picture.
 
 ## LoRAs
 
