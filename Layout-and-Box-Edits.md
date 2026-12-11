@@ -1,6 +1,6 @@
 # Layout and Box Edits
 
-The distilled model with the **flux3** preset (Euler, FLUX.3, 16 steps, CFG 1), `flux3_image_klein_sd_int8_convrot`, text encoder `qwen3vl_4b_int8_convrot`. The coloured frames are drawn on top afterwards, to show the boxes of each prompt; the model does not draw them.
+The distilled model with the **FLUX.3 Image** preset (**flux3** on an older Forge Neo; Euler, FLUX.3, 16 steps, CFG 1), `flux3_image_klein_sd_int8_convrot`, text encoder `qwen3vl_4b_int8_convrot`. The coloured frames are drawn on top afterwards, to show the boxes of each prompt; the model does not draw them.
 
 The boxes follow [Black Forest Labs' guide](https://docs.bfl.ai/flux_3/flux3_image_bounding_boxes): a JSON list at the end of the prompt, each element with an `id`, a `bbox` of `[top, left, bottom, right]` on a 0-1000 grid and a `desc`, and the caption names each element as `<id>`.
 

@@ -1,6 +1,6 @@
 # Reference Images
 
-The distilled model with the **flux3** preset (Euler, FLUX.3, 16 steps, CFG 1), `flux3_image_klein_sd_int8_convrot`.
+The distilled model with the **FLUX.3 Image** preset (**flux3** on an older Forge Neo; Euler, FLUX.3, 16 steps, CFG 1), `flux3_image_klein_sd_int8_convrot`.
 
 ### One reference: img2img
 

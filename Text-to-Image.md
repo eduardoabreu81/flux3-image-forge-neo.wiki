@@ -1,6 +1,6 @@
 # Text to Image
 
-The **flux3** preset for the distilled model: Euler, schedule FLUX.3, 16 steps, CFG 1, empty negative prompt. Autoencoder `flux2-vae`.
+The **FLUX.3 Image** preset (**flux3** on an older Forge Neo) for the distilled model: Euler, schedule FLUX.3, 16 steps, CFG 1, empty negative prompt. Autoencoder `flux2-vae`.
 
 ### Red fox
 
