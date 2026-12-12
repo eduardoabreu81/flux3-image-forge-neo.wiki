@@ -6,5 +6,6 @@ Examples made with the extension, in full resolution, with the prompt and the se
 - [[Reference Images]] - editing a picture, and combining several with ImageStitch
 - [[Layout and Box Edits]] - placing things with boxes in the prompt, and adding, removing or moving them in a picture
 - [[How It Works]] - technical notes: the model, the text encoder, the schedule, older GPUs, references, layouts, LoRAs and the supported files
+- [[Changelog]] - what each version brought
 
 Installation and settings are in the [README](https://github.com/eduardoabreu81/flux3-image-forge-neo#readme).
