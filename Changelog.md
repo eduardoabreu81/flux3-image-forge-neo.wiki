@@ -2,6 +2,13 @@
 
 See also the [releases](https://github.com/eduardoabreu81/flux3-image-forge-neo/releases).
 
+## v0.3.0 - Runs On reForge
+
+- **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6), which loads FLUX 3 on ComfyUI's code; the extension adds only what reForge lacks and changes no reForge file
+- **Reference images on reForge** - reForge's own field (up to three), each brought down to about one megapixel on the 16-pixel grid before the autoencoder
+- **Layout by Boxes on reForge** - the JSON that sd-dynamic-prompts breaks is put back together before the prompt is encoded
+- **Forge Neo unchanged** - everything works as in v0.2.0
+
 ## v0.2.0 - Forge Neo's New Presets
 
 - **Works with Forge Neo's new UI presets** - after Forge Neo's [presets update](https://github.com/Haoming02/sd-webui-forge-classic/pull/1680) the extension stayed disabled; it now loads on the new Forge Neo and on older ones. The preset is now called **FLUX.3 Image** and shows in Forge's **Preset Editor**, where you can change it or save your own variants
