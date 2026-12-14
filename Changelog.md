@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/flux3-image-forge-neo/releases).
 
+## v0.3.1 - Quiet On reForge
+
+- **No "not verified" notice on reForge** - reForge lists the extension among its verified third-party scripts, so the "is not verified with third-party scripts" notice it writes on every generation of other families no longer names it
+- **Forge Neo unchanged** - the same pictures as v0.3.0, pixel for pixel
+
 ## v0.3.0 - Runs On reForge
 
 - **Runs on reForge** - the same install now also works on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge) (Panchovix, Gradio 6), which loads FLUX 3 on ComfyUI's code; the extension adds only what reForge lacks and changes no reForge file
