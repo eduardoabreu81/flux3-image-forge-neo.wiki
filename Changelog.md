@@ -2,6 +2,11 @@
 
 See also the [releases](https://github.com/eduardoabreu81/flux3-image-forge-neo/releases).
 
+## v0.3.2 - Fast Edits On 8 GB Cards
+
+- **Edits with a large reference no longer crawl on 8 GB cards** - on an RTX 2070, an img2img edit (or a large ImageStitch reference) took about 5 minutes, against 25 seconds for a picture with no reference: Forge Neo planned the memory for the picture alone, kept the whole model on the card and ran out of room for the reference. The reference is now counted, and the same edit takes under a minute (46 s of sampling at 1024x1024, 16 steps)
+- Nothing changes for pictures without a reference
+
 ## v0.3.1 - Quiet On reForge
 
 - **No "not verified" notice on reForge** - reForge lists the extension among its verified third-party scripts, so the "is not verified with third-party scripts" notice it writes on every generation of other families no longer names it
