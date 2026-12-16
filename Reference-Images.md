@@ -37,3 +37,25 @@ Full-color indoor large-format photograph in a vertical composition: the red fox
 ```
 
 832×1248, seed 42 - about 84 seconds. Each reference adds to the time; up to 10 are supported.
+
+### Any seed works
+
+<a href="images/edit-any-seed.jpg"><img src="images/edit-any-seed.jpg" alt="A red convertible, the edit to yellow before version 0.3.3, ochre and dull, and the edit now, bright yellow" width="900"></a>
+
+Before version 0.3.3, an edit with the seed and size that had made its picture came out harsher, with dull and dirty colors: it started from the very noise the picture had grown from. The extension now shuffles the noise of every edit, so any seed works, also that one. The same seed and pictures still give the same edit.
+
+img2img, 1024×1024, seed 42 for the picture and for both edits, the whole picture described again with the new color:
+
+```text
+Full-color photograph, wide shot from the side of the road in bright late-morning sun: four friends in their twenties ride in a vintage yellow convertible with the top down, driving along a coastal highway. The driver, a young man with a short beard and sunglasses, holds the wheel; next to him a young woman with long braids raises both arms in the wind; in the back seat a red-haired man laughs and a woman in a straw hat holds it down with one hand. The car's yellow paint and chrome bumper shine, its wheels are blurred by the speed. Behind them, a low stone wall, dark cliffs and a turquoise sea with white waves under a blue sky with a few small clouds. Natural skin texture, crisp detail
+```
+
+With two references the same seed could leave the second one out. The two cars in **ImageStitch Integrated**, txt2img, seed 42, which had made the first picture:
+
+<a href="images/edit-any-seed-2-refs.jpg"><img src="images/edit-any-seed-2-refs.jpg" alt="Two pictures of red convertibles; before, only the first car, painted yellow; now, the yellow car in front and the red one behind" width="900"></a>
+
+```text
+Full-color photograph, wide shot from the side of the road in bright late-morning sun: on a coastal highway, the red convertible of the first image with its four friends drives in front, now painted yellow, and the red convertible of the second image with its four friends follows close behind it, still red. Behind them, a low stone wall, dark cliffs and a turquoise sea with white waves under a blue sky with a few small clouds. Natural skin texture, crisp detail
+```
+
+On an A40 with `flux3-image-klein-int8-convrot`: about 20 seconds with one reference, 30 with two.
